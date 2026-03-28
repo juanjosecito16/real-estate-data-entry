@@ -1,0 +1,201 @@
+listing_id,address,city,state,price,property_type,bedrooms,bathrooms,sqft,listing_date,agent_name
+RE-0087,9483 lincoln ln,NEW YORK,ny,314657,Single Family,3.0,3.0,4449.0,05/07/2023,David Williams
+RE-0121,4335 cedar way,Miamii,FL,$1209K,CONDO,2.0,3.5,1736.0,2022-11-25,Emily Wilson
+RE-0023,1684 Adams Ave.,Los Angeles,california,751985,Multi Family,1.0,3.0,732.0,09/12/2022,David Williams
+RE-0012,2245 Elm Drive,new york,NY,354684,single family,1.0,3.0,1119.0,07/04/2023,Sarah Brown
+RE-0112,3180 River Ave,houston,Texas,400201,house,4.0,4.0,3739.0,"March 24, 2023",Lisa Chen
+RE-0003,1717 Harrison Ave.,houston,tx,,Apt,5.0,3.5,1269.0,01/17/2023,Maria Garcia
+RE-0122,7118 elm rd,houston,Tex,0.1M,Multi Family,2.0,3.0,3905.0,"December 20, 2022",John Smith
+RE-0095,1959 Main St,LA,CA,391K,Single-Family,1.0,4.0,929.0,"January 13, 2022",Lisa Chen
+RE-0067,3873 WILLOW ST,CHICAGO,illinois,285123,house,2.0,1.0,2446.0,2024-01-03,James Davis
+RE-0064,3609 JEFFERSON RD,New york,New York,160094,Single family home,1.0,2.0,2221.0,"May 07, 2022",Lisa Chen
+RE-0109,6645 washington pl,Chicgo,il,"$995,595",apartment,4.0,3.5,3667.0,"September 21, 2022",Lisa Chen
+RE-0097,9604 Madison Ct,HOUSTON,Tex,192403,Single family home,2.0,3.5,658.0,2022-05-07,David Williams
+RE-0139,3158 SUNSET RD,houston,TX,0.6M,duplex,5.0,3.5,563.0,05/01/2024,David Williams
+RE-0066,9241 Jefferson Street,Los Angeles,Cal,186323,Single family home,2.0,3.5,757.0,2023-09-13,Sarah Brown
+RE-0121,4335 cedar way,Miamii,FL,$1209K,CONDO,2.0,3.5,1736.0,2022-11-25,Emily Wilson
+RE-0156,4775 LAKE ST,chicago,IL,0.5M,APARTMENT,2.0,2.5,507.0,"March 19, 2024",David Williams
+RE-0025,3213 Monroe Pl.,Miamii,fl,$258K,apt,2.0,4.0,2333.0,2022-05-21,Maria Garcia
+RE-0100,2729 sunset ln,Miamii,fl,"$587,549",Single Family,1.0,1.0,958.0,"April 20, 2022",Robert Johnson
+RE-0154,2872 PARK ST,HOUSTON,texas,"$361,350",Single family home,4.0,1.0,1802.0,2023-04-13,Maria Garcia
+RE-0047,375 Lake Street,HOUSTON,Tex,"$394,894",Condominium,3.0,2.5,,2022-05-04,John Smith
+RE-0179,9593 WILLOW DR,chicago,Ill,135838,Single family home,5.0,2.5,1728.0,2023-07-04,James Davis
+RE-0140,4918 Hill Way,PHOENIX,Ariz,610K,Multi Family,4.0,2.0,3320.0,2022-01-02,David Williams
+RE-0144,2487 river ave,LOS ANGELES,california,0.6M,condominium,,4.0,1110.0,09/10/2022,Emily Wilson
+RE-0075,4247 Washington Blvd,new york,new york,155K,multifamily,1.0,4.0,,"February 23, 2023",Sarah Brown
+RE-0103,9010 RIVER LN,NEW YORK,N.Y.,0.3M,Single family home,,1.0,3431.0,2024-02-18,Sarah Brown
+RE-0170,1365 pine rd,Chicago,IL,$602K,HOUSE,4.0,3.0,2686.0,2022-06-01,Maria Garcia
+RE-0102,4423 maple dr,miami,FL,,multifamily,6.0,3.5,1677.0,05/04/2023,Robert Johnson
+RE-0162,8328 Adams Ct.,New York,ny,"$1,202,607",house,2.0,1.0,,09/26/2023,Robert Johnson
+RE-0110,3862 Monroe Dr.,los angeles,california,"$309,731",Town House,2.0,1.5,3462.0,"December 01, 2022",Sarah Brown
+RE-0178,9659 Adams Way,MIAMI,Florida,,Condominium,5.0,,2882.0,08/26/2022,Sarah Brown
+RE-0058,892 Pine Pl.,new york,N.Y.,292326,house,5.0,2.0,2386.0,2022-10-13,Lisa Chen
+RE-0107,8735 Elm Ct.,Miami,florida,338117,condominium,6.0,1.0,2229.0,10/24/2023,Sarah Brown
+RE-0161,5952 Monroe Pl,Chicago,illinois,1.0M,multi-family,6.0,4.0,2062.0,08/14/2023,David Williams
+RE-0085,4137 Madison Rd,L.A.,ca,506531,House,6.0,1.5,836.0,2024-01-22,Maria Garcia
+RE-0125,1409 HARRISON AVE,Miamii,Florida,200507,apt,,2.5,2413.0,"May 28, 2022",Emily Wilson
+RE-0086,8570 jackson way,New York,NY,608988,SFH,2.0,2.5,1679.0,04/10/2024,Lisa Chen
+RE-0127,947 Lake Rd,Miami,fl,0.2M,Multi Family,1.0,3.0,2483.0,05/12/2023,John Smith
+RE-0144,2487 river ave,LOS ANGELES,california,0.6M,condominium,,4.0,1110.0,09/10/2022,Emily Wilson
+RE-0081,694 Willow Way,chicago,Illinois,598K,multifamily,4.0,1.5,2815.0,08/12/2022,James Davis
+RE-0117,5457 JACKSON ST,MIAMI,Fla,1000K,TOWNHOUSE,2.0,2.5,2604.0,02/21/2024,Sarah Brown
+RE-0130,8130 Pine Blvd.,Chicago,IL,408680,apt,5.0,1.0,,11/04/2022,John Smith
+RE-0129,3389 Lincoln Court,CHICAGO,il,0.3M,SFH,,2.5,3743.0,2022-05-01,Lisa Chen
+RE-0061,8416 jackson ave,Chicgo,Illinois,310K,sfh,4.0,1.5,1585.0,2024-02-18,Maria Garcia
+RE-0123,221 RIVER AVE,MIAMI,fl,"$178,955",duplex,2.0,1.5,3679.0,2023-04-08,Robert Johnson
+RE-0028,4115 WASHINGTON AVE,Los Angeles,california,500029,town house,1.0,2.5,,"June 14, 2023",David Williams
+RE-0041,661 main pl,phoenix,,149973,Town House,5.0,3.0,,"November 07, 2023",Maria Garcia
+RE-0046,8515 JACKSON LN,los angeles,ca,$752K,Duplex,1.0,3.5,1995.0,2022-08-25,Emily Wilson
+RE-0116,4478 Adams Ave,NEW YORK,ny,240K,APARTMENT,3.0,1.0,3969.0,2023-08-12,Lisa Chen
+RE-0032,6029 hill ave,NEW YORK,,$192K,Townhouse,3.0,3.0,3610.0,2022-07-30,Emily Wilson
+RE-0155,5875 Oak Dr.,L.A.,,168K,CONDO,4.0,2.0,,09/01/2022,James Davis
+RE-0033,7668 LAKE LN,Phoenix,arizona,135502,Town House,5.0,3.0,1276.0,2023-06-11,Lisa Chen
+RE-0014,5545 pine ave,Houston,texas,993675,multifamily,6.0,1.5,2614.0,01/24/2022,Sarah Brown
+RE-0118,727 Cedar Lane,Miamii,FL,137463,Condominium,6.0,3.5,3264.0,"December 27, 2022",David Williams
+RE-0079,4203 monroe blvd,Phoenix,AZ,,HOUSE,5.0,3.0,4297.0,"January 15, 2023",Robert Johnson
+RE-0132,540 Monroe Blvd,,CA,410379,Townhouse,1.0,,4071.0,04/22/2024,David Williams
+RE-0029,815 Maple Dr,Phoenix,arizona,"$286,297",Single family home,2.0,,2229.0,"May 19, 2024",David Williams
+RE-0019,4621 elm blvd,Houston,TX,204359,Multi Family,6.0,1.5,3005.0,"April 26, 2024",Emily Wilson
+RE-0142,8966 Hill Ln.,,Cal,,Single family home,5.0,4.0,538.0,2024-03-21,Emily Wilson
+RE-0135,1805 Main Way,Los Angeles,CA,167151,Single Family,4.0,1.0,,"January 07, 2024",Lisa Chen
+RE-0098,683 Cedar Place,MIAMI,florida,764K,HOUSE,5.0,1.0,1195.0,09/24/2022,Lisa Chen
+RE-0089,8746 JACKSON ST,New york,ny,504006,Single family home,5.0,3.5,4008.0,"February 08, 2023",Sarah Brown
+RE-0059,6018 hill pl,Houston,Tex,$1006K,House,1.0,1.5,2541.0,"November 22, 2023",James Davis
+RE-0114,7613 sunset dr,Los Angeles,Cal,$395K,Townhouse,6.0,1.0,4164.0,03/06/2023,James Davis
+RE-0150,1233 Park Rd,new york,new york,604381,multi-family,6.0,1.0,2428.0,2022-11-28,David Williams
+RE-0037,3576 river rd,,new york,387748,Single family home,5.0,3.5,1323.0,"September 12, 2022",John Smith
+RE-0164,2784 MONROE AVE,Phoenix,Arizona,143946,apartment,4.0,3.0,2551.0,2024-02-19,Maria Garcia
+RE-0170,1365 pine rd,Chicago,IL,$602K,HOUSE,4.0,3.0,2686.0,2022-06-01,Maria Garcia
+RE-0052,5534 Harrison Way,chicago,Illinois,166811,apt,2.0,2.5,4212.0,2022-12-07,James Davis
+RE-0127,947 Lake Rd,Miami,fl,0.2M,Multi Family,1.0,3.0,2483.0,05/12/2023,John Smith
+RE-0141,4852 LAKE ST,chicago,il,193973,CONDO,5.0,1.0,2711.0,2023-07-21,James Davis
+RE-0083,4489 Willow Ct.,NEW YORK,N.Y.,304K,Condominium,4.0,3.5,2005.0,"April 03, 2023",Emily Wilson
+RE-0116,4478 Adams Ave,NEW YORK,ny,240K,APARTMENT,3.0,1.0,3969.0,2023-08-12,Lisa Chen
+RE-0096,4753 River Pl.,LA,Cal,$591K,HOUSE,,3.5,698.0,2024-01-12,John Smith
+RE-0038,3070 Elm Boulevard,NY City,,$386K,condo,6.0,1.5,846.0,"August 23, 2023",Robert Johnson
+RE-0133,8097 cedar ln,phoenix,AZ,335668,Apt,6.0,3.0,4325.0,2022-02-25,John Smith
+RE-0103,9010 RIVER LN,NEW YORK,N.Y.,0.3M,Single family home,,1.0,3431.0,2024-02-18,Sarah Brown
+RE-0099,8504 Washington Drive,LOS ANGELES,ca,247433,Apartment,5.0,3.5,526.0,05/28/2024,James Davis
+RE-0050,419 Jefferson Pl.,Houston,TX,158997,apartment,5.0,4.0,1067.0,2023-10-22,Emily Wilson
+RE-0006,8625 Washington Boulevard,L.A.,CA,0.7M,Condo,6.0,2.0,2934.0,"May 24, 2023",Emily Wilson
+RE-0018,7448 Lincoln Ave,houston,Texas,"$464,131",Condominium,6.0,2.0,855.0,"March 31, 2024",James Davis
+RE-0159,210 Elm Place,Los Angeles,ca,1.2M,condo,6.0,4.0,4373.0,05/20/2023,John Smith
+RE-0169,485 Willow Ln.,NEW YORK,ny,1186172,Single family home,1.0,3.0,555.0,03/21/2023,John Smith
+RE-0046,8515 JACKSON LN,los angeles,ca,$752K,Duplex,1.0,3.5,1995.0,2022-08-25,Emily Wilson
+RE-0086,8570 jackson way,New York,NY,608988,SFH,2.0,2.5,1679.0,04/10/2024,Lisa Chen
+RE-0063,8086 Oak Boulevard,New york,new york,988709,Single-Family,3.0,1.5,1259.0,"October 31, 2023",Emily Wilson
+RE-0065,4115 Pine Way,Houston,Tex,247213,SFH,3.0,2.0,3520.0,05/01/2023,James Davis
+RE-0027,2949 park ct,Los Angeles,Cal,440K,Single-Family,6.0,2.5,2611.0,2023-02-18,James Davis
+RE-0149,4269 hill dr,Los Angeles,california,336942,multifamily,1.0,2.0,3720.0,"June 10, 2023",Emily Wilson
+RE-0042,8394 Adams Ln,MIAMI,Florida,1010K,sfh,6.0,3.5,4496.0,2023-04-17,James Davis
+RE-0053,6260 River Dr,los angeles,california,0.5M,sfh,3.0,2.0,3815.0,08/07/2023,John Smith
+RE-0180,9395 Jackson Way,phoenix,arizona,0.2M,apartment,1.0,3.5,779.0,06/22/2023,Maria Garcia
+RE-0082,1860 Jefferson Rd,Phoenix,Arizona,1012K,House,5.0,,3602.0,11/20/2023,Sarah Brown
+RE-0008,4005 MAIN CT,miami,fl,176177,,3.0,1.5,3524.0,2022-09-11,James Davis
+RE-0092,6997 Oak St,Los Angeles,ca,344952,APARTMENT,3.0,3.0,1418.0,"February 28, 2023",David Williams
+RE-0174,1882 Harrison Ave.,NEW YORK,N.Y.,737032,multifamily,4.0,2.0,3512.0,02/21/2024,Lisa Chen
+RE-0151,1497 Lincoln Court,Houston,Tex,"$261,461",,,2.5,3437.0,07/19/2022,Robert Johnson
+RE-0071,7085 Hill Pl,houston,texas,$304K,CONDO,3.0,3.5,1566.0,2022-07-23,Lisa Chen
+RE-0167,9637 HARRISON ST,HOUSTON,Texas,747K,duplex,,3.5,3091.0,2022-01-12,Maria Garcia
+RE-0112,3180 River Ave,houston,Texas,400201,house,4.0,4.0,3739.0,"March 24, 2023",Lisa Chen
+RE-0009,1002 Lake Court,HOUSTON,texas,211846,duplex,5.0,2.0,3393.0,2023-03-02,James Davis
+RE-0105,6469 River Ave.,phoenix,Arizona,385K,condo,,1.0,1924.0,05/18/2023,Emily Wilson
+RE-0080,4016 Pine Blvd.,los angeles,CA,172574,multi-family,2.0,,1018.0,05/07/2024,Emily Wilson
+RE-0126,5710 Lake Pl.,Los Angeles,California,350334,TOWNHOUSE,3.0,4.0,2407.0,2023-01-19,James Davis
+RE-0165,1464 Jefferson Blvd.,NY City,New York,239824,Town House,4.0,1.5,4383.0,04/25/2024,James Davis
+RE-0030,1772 Harrison Pl.,houston,texas,169144,Multi Family,6.0,1.5,2242.0,2022-03-16,John Smith
+RE-0004,771 Willow Drive,PHOENIX,az,0.4M,,5.0,2.5,1981.0,11/03/2022,Robert Johnson
+RE-0040,8570 Jackson St.,PHOENIX,Arizona,161021,Single Family,,2.0,4430.0,2022-04-18,Emily Wilson
+RE-0051,6293 Park Boulevard,New york,,$295K,,6.0,3.5,1565.0,"February 20, 2023",Lisa Chen
+RE-0078,298 Lincoln Drive,HOUSTON,Tex,,Duplex,2.0,2.5,965.0,04/20/2024,James Davis
+RE-0164,2784 MONROE AVE,Phoenix,Arizona,143946,apartment,4.0,3.0,2551.0,2024-02-19,Maria Garcia
+RE-0115,8119 Lake Lane,Miamii,Fla,155367,APARTMENT,6.0,3.5,4310.0,06/12/2024,Sarah Brown
+RE-0055,3147 Hill Way,New york,N.Y.,312809,Single Family,1.0,2.5,3406.0,2024-02-22,Emily Wilson
+RE-0091,7294 Sunset Rd,Chicago,Illinois,194534,Condominium,5.0,2.0,,02/18/2022,Emily Wilson
+RE-0163,3609 Cedar Pl,New York,NY,1009K,Single family home,1.0,4.0,,"October 15, 2023",Emily Wilson
+RE-0044,5523 OAK CT,New York,New York,$751K,town house,5.0,,2403.0,2023-04-23,Maria Garcia
+RE-0160,8691 ADAMS BLVD,Houston,Texas,0.6M,House,,3.5,2020.0,"August 12, 2023",John Smith
+RE-0049,4918 CEDAR ST,Chicago,IL,"$744,359",sfh,,2.5,,11/20/2022,Sarah Brown
+RE-0171,1574 Pine Way.,phoenix,arizona,259114,Town House,5.0,2.0,3939.0,"April 11, 2023",Lisa Chen
+RE-0060,2993 HILL WAY,new york,N.Y.,0.2M,town house,4.0,2.0,3295.0,02/10/2023,John Smith
+RE-0016,2608 willow dr,Miamii,Florida,251961,CONDO,6.0,1.0,,2024-03-20,Emily Wilson
+RE-0054,4742 Jefferson Way.,miami,Fla,296082,Apartment,3.0,3.0,,01/04/2023,Lisa Chen
+RE-0021,2927 River Ln.,new york,ny,343498,multifamily,2.0,1.0,4227.0,2024-01-28,Emily Wilson
+RE-0015,7866 Harrison St.,LOS ANGELES,CA,$1013K,APARTMENT,3.0,1.5,1956.0,03/01/2024,Sarah Brown
+RE-0033,7668 LAKE LN,Phoenix,arizona,135502,Town House,5.0,3.0,1276.0,2023-06-11,Lisa Chen
+RE-0134,8812 Madison Way,New York,NY,"$747,685",Apartment,4.0,3.0,917.0,"March 26, 2022",Emily Wilson
+RE-0077,6106 Elm Boulevard,MIAMI,Fla,$307K,Condominium,1.0,2.0,3552.0,2023-08-04,James Davis
+RE-0010,1794 elm blvd,los angeles,California,"$150,891",Single family home,3.0,1.0,1096.0,"March 06, 2023",Sarah Brown
+RE-0106,9065 Lake Ct.,MIAMI,,,condo,2.0,3.5,,05/26/2023,Maria Garcia
+RE-0108,3510 Cedar Way.,LA,California,414K,apartment,,3.0,,"February 12, 2024",John Smith
+RE-0158,6865 Elm Ave.,L.A.,california,"$191,751",townhouse,6.0,3.5,3074.0,04/11/2024,David Williams
+RE-0013,386 Elm Dr.,phoenix,Arizona,0.7M,townhouse,3.0,2.5,1003.0,2022-04-29,Emily Wilson
+RE-0017,2278 Willow Road,CHICAGO,illinois,167224,sfh,4.0,1.5,1883.0,2022-07-29,John Smith
+RE-0048,8548 Washington Way,chicago,IL,$994K,CONDO,1.0,2.5,2098.0,"June 09, 2024",Maria Garcia
+RE-0148,9813 Willow Way,,new york,353K,Townhouse,1.0,3.5,2574.0,02/07/2023,Emily Wilson
+RE-0120,6425 HILL BLVD,Miamii,Fla,"$309,900",multi-family,4.0,2.0,3709.0,05/21/2024,David Williams
+RE-0022,6667 Jackson Way.,miami,fl,202154,duplex,4.0,4.0,1250.0,09/16/2023,Robert Johnson
+RE-0162,8328 Adams Ct.,New York,ny,"$1,202,607",house,2.0,1.0,,09/26/2023,Robert Johnson
+RE-0131,2234 Adams St.,NY City,ny,"$405,207",Townhouse,6.0,3.5,,"September 03, 2023",Maria Garcia
+RE-0037,3576 river rd,,new york,387748,Single family home,5.0,3.5,1323.0,"September 12, 2022",John Smith
+RE-0074,4291 Jackson Boulevard,NY City,new york,1210486,single family,6.0,3.0,3406.0,2023-09-27,Lisa Chen
+RE-0031,1090 Cedar Ave.,miami,FL,313271,apartment,1.0,2.0,2765.0,2023-03-04,Robert Johnson
+RE-0147,9593 oak rd,chicago,Ill,160901,House,,2.0,4066.0,2023-12-24,Emily Wilson
+RE-0034,1288 Madison Ct.,houston,tx,308K,sfh,3.0,1.5,3909.0,"December 25, 2023",Robert Johnson
+RE-0146,9846 Sunset Ct.,,California,$311K,Condominium,1.0,2.5,,"August 31, 2023",Robert Johnson
+RE-0166,4830 Willow Pl,,FL,1.2M,condominium,2.0,4.0,1872.0,2024-01-03,Sarah Brown
+RE-0175,8416 PARK WAY,MIAMI,Florida,$742K,multifamily,5.0,1.0,3525.0,"May 26, 2024",Emily Wilson
+RE-0124,4632 Harrison Blvd.,LA,CA,$765K,SFH,4.0,3.5,1372.0,06/28/2023,Emily Wilson
+RE-0052,5534 Harrison Way,chicago,Illinois,166811,apt,2.0,2.5,4212.0,2022-12-07,James Davis
+RE-0101,1695 Main St,chicago,IL,987222,HOUSE,5.0,4.0,1988.0,"July 24, 2022",Maria Garcia
+RE-0157,4148 Madison Street,los angeles,california,"$590,920",multifamily,2.0,3.0,3655.0,"August 24, 2022",Robert Johnson
+RE-0139,3158 SUNSET RD,houston,TX,0.6M,duplex,5.0,3.5,563.0,05/01/2024,David Williams
+RE-0062,5677 willow blvd,phoenix,Ariz,"$736,848",condominium,1.0,1.5,596.0,09/03/2023,James Davis
+RE-0036,2828 Pine Street,Phoenix,Arizona,299608,Single family home,3.0,2.0,4483.0,2023-07-15,Lisa Chen
+RE-0011,6469 Washington Blvd.,PHOENIX,AZ,464475,condominium,4.0,2.5,,"May 09, 2023",James Davis
+RE-0023,1684 Adams Ave.,Los Angeles,california,751985,Multi Family,1.0,3.0,732.0,09/12/2022,David Williams
+RE-0072,2861 HILL BLVD,LA,California,337123,Single family home,2.0,3.0,2655.0,"August 25, 2022",Maria Garcia
+RE-0120,6425 HILL BLVD,Miamii,Fla,"$309,900",multi-family,4.0,2.0,3709.0,05/21/2024,David Williams
+RE-0094,8900 CEDAR WAY,Miami,FL,0.8M,townhouse,6.0,,2317.0,"September 09, 2023",Emily Wilson
+RE-0119,2619 Pine Way.,new york,N.Y.,"$441,947",Single Family,1.0,4.0,3770.0,10/12/2023,Emily Wilson
+RE-0145,9857 Maple Road,Chicago,Illinois,354569,CONDO,3.0,3.0,,01/22/2022,John Smith
+RE-0002,4874 oak ave,PHOENIX,az,,House,2.0,1.0,2780.0,05/29/2024,David Williams
+RE-0084,353 Main Court,los angeles,Cal,1205269,multifamily,2.0,4.0,2438.0,02/14/2023,Maria Garcia
+RE-0146,9846 Sunset Ct.,,California,$311K,Condominium,1.0,2.5,,"August 31, 2023",Robert Johnson
+RE-0088,5798 HILL RD,Phoenix,Arizona,"$198,220",Townhouse,,3.5,,01/21/2023,David Williams
+RE-0138,4236 Sunset Court,chicago,Illinois,1.2M,Townhouse,2.0,3.5,3784.0,2023-03-04,James Davis
+RE-0005,8878 Hill Ave.,MIAMI,fl,0.5M,Town House,4.0,2.0,2994.0,03/16/2022,James Davis
+RE-0039,8163 WILLOW WAY,Miamii,Florida,"$308,729",House,6.0,3.0,3069.0,"March 16, 2023",Robert Johnson
+RE-0172,4445 RIVER PL,Miamii,fl,305080,,3.0,1.0,1492.0,12/08/2022,Lisa Chen
+RE-0035,4005 Oak Blvd,Houston,texas,390349,HOUSE,6.0,4.0,2060.0,"June 10, 2024",David Williams
+RE-0113,7217 Pine Ct,Phoenix,arizona,609190,house,,1.5,4219.0,2024-05-23,James Davis
+RE-0153,1398 LINCOLN BLVD,Houston,TX,208387,apt,2.0,2.5,4066.0,2022-06-02,James Davis
+RE-0057,6304 oak st,new york,ny,$156K,Single Family,6.0,2.0,2663.0,2023-10-14,Maria Garcia
+RE-0070,4896 MAPLE AVE,LA,CA,238159,Apartment,6.0,2.5,1209.0,08/28/2022,James Davis
+RE-0045,2344 Pine Avenue,Phoenix,arizona,437505,,4.0,,4254.0,08/04/2022,Maria Garcia
+RE-0020,4038 Park Pl.,miami,FL,161193,APARTMENT,6.0,,2276.0,06/11/2024,Lisa Chen
+RE-0007,9560 Elm Lane,New York,NY,$1008K,Townhouse,5.0,3.5,3866.0,2023-04-02,James Davis
+RE-0056,914 Jefferson Place,New york,New York,1189K,Single Family,2.0,3.0,4480.0,11/30/2023,Emily Wilson
+RE-0076,7085 pine ave,Los Angeles,Cal,500843,Condominium,1.0,,2119.0,"November 11, 2023",Robert Johnson
+RE-0001,1794 Jefferson St,Chicago,illinois,,House,1.0,2.5,2212.0,03/13/2022,Maria Garcia
+RE-0173,6249 Jefferson Way,phoenix,Arizona,0.2M,Apartment,3.0,2.0,4097.0,2022-08-10,John Smith
+RE-0136,8361 LAKE ST,HOUSTON,Texas,1009882,condo,6.0,,3405.0,2023-05-26,David Williams
+RE-0128,8185 MADISON BLVD,Los Angeles,california,351K,,4.0,2.0,2230.0,"September 15, 2022",John Smith
+RE-0177,9692 MONROE CT,HOUSTON,texas,,APARTMENT,5.0,,2074.0,2023-10-26,John Smith
+RE-0069,5281 Lincoln Ave.,,Ill,1190K,Condominium,1.0,3.5,638.0,"May 09, 2023",Sarah Brown
+RE-0168,2201 Elm Road,Phoenix,az,736K,Single Family,4.0,,3680.0,"April 10, 2023",John Smith
+RE-0137,8174 Oak St,,ny,$173K,condo,6.0,3.0,1179.0,2024-05-31,John Smith
+RE-0043,5490 Pine St.,new york,NY,0.6M,Single family home,6.0,3.5,3338.0,"November 08, 2022",Robert Johnson
+RE-0111,2751 WASHINGTON DR,Los Angeles,California,738K,condominium,2.0,1.5,3755.0,"November 06, 2022",David Williams
+RE-0090,4324 LINCOLN BLVD,CHICAGO,IL,"$442,538",townhouse,6.0,1.0,1713.0,"April 19, 2024",David Williams
+RE-0073,5325 Oak Ave,Miamii,Florida,0.5M,House,3.0,1.5,988.0,02/21/2022,Lisa Chen
+RE-0024,8790 Maple Place,NY City,NY,1214294,apartment,3.0,,4486.0,"June 02, 2023",Lisa Chen
+RE-0143,1079 Harrison Rd,Phoenix,Ariz,$602K,Duplex,5.0,2.0,2452.0,"June 03, 2023",Lisa Chen
+RE-0134,8812 Madison Way,New York,NY,"$747,685",Apartment,4.0,3.0,917.0,"March 26, 2022",Emily Wilson
+RE-0093,1596 River Rd.,phoenix,Arizona,185K,town house,2.0,,892.0,"March 07, 2022",Robert Johnson
+RE-0104,5765 Adams Ln.,PHOENIX,AZ,1198530,Condominium,5.0,4.0,902.0,2022-12-22,John Smith
+RE-0152,969 willow rd,L.A.,CA,412598,Townhouse,1.0,2.5,4482.0,2022-12-14,Lisa Chen
+RE-0068,4940 Adams Boulevard,chicago,IL,$1209K,multifamily,6.0,4.0,1119.0,09/14/2023,Sarah Brown
+RE-0026,5072 washington ave,houston,TX,$257K,,1.0,4.0,1132.0,"January 04, 2024",Sarah Brown
+RE-0110,3862 Monroe Dr.,los angeles,california,"$309,731",Town House,2.0,1.5,3462.0,"December 01, 2022",Sarah Brown
+RE-0176,8933 Park Way,Chicago,Ill,1203020,Apartment,4.0,3.0,1112.0,2023-03-04,Maria Garcia
